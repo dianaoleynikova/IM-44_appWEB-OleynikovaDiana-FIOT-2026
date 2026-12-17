@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Магазин — TaskTracker</title>
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <link rel="stylesheet" href="css/shop.css">
+  <script src="js/shop.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="index.html"><img src="images/logo.svg" alt="Логотип TaskTracker" width="36" height="36"><span>TaskTracker</span></a>
+    <a href="index.html">← На головну</a>
+  </header>
+
+  <main class="shop">
+    <section>
+      <h1>Магазин доповнень</h1>
+      <p class="hint">Натисніть на картку, щоб побачити опис у модальному вікні.</p>
+      <ul class="products" id="products"></ul>
+    </section>
+
+    <section class="cart" aria-labelledby="cart-title">
+      <h2 id="cart-title">Кошик <span id="cart-count" class="badge">0</span></h2>
+      <ul class="cart-list" id="cart-list"></ul>
+      <p id="cart-empty" class="hint">Кошик порожній</p>
+      <nav class="pager" id="pager" aria-label="Сторінки кошика"></nav>
+      <p class="total">Разом: <b id="cart-total">0</b> грн</p>
+      <button type="button" id="cart-clear" class="ghost">Очистити кошик</button>
+    </section>
+  </main>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Закрити">×</button>
+      <h2 id="modal-title"></h2>
+      <p id="modal-price" class="price"></p>
+      <p id="modal-text"></p>
+      <button type="button" id="modal-add">Додати в кошик</button>
+    </div>
+  </div>
+</body>
+</html>
